@@ -1,0 +1,45 @@
+[project]
+name = "lab4-generics"
+version = "0.1.0"
+description = "Generic programming: Bubble & Patience sorting and Undirected Graph (adjacency matrix)"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+lab4-cli = "cli:run_cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["sorting", "graph", "cli"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.11.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["test"]
+python_files = ["test_*.py"]
+
+[tool.coverage.run]
+source = ["sorting", "graph", "cli"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
