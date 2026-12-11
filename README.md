@@ -21,6 +21,6 @@ Generated with [Doxygen](https://www.doxygen.nl/) and [pdoc](https://pdoc.dev/) 
 
 [Laboratory work №1: Prebuilt *.exe for Win11](https://github.com/damseletteX/PPOIS/releases/tag/Lab1)
 
-[Laboratory work №2: Prebuilt *.exe for Win11](---)
+[Laboratory work №2: Prebuilt *.exe for Win11](https://github.com/damseletteX/PPOIS-OOP-projects/releases/tag/Lab2)
 
-[Laboratory work №3: Prebuilt *.exe for Win11](---)
+[Laboratory work №3: Prebuilt *.exe for Win11](https://github.com/damseletteX/PPOIS-OOP-projects/releases/tag/Lab3)
