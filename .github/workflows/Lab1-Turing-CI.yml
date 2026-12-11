@@ -217,3 +217,37 @@ jobs:
         run: |
           uv run --with coverage coverage run -m pytest
           uv run --with coverage coverage report --fail-under=91
+
+# ---------------- Lab for fun) ----------------
+  bonus-lab-lint-and-test:
+    name: Bonus Lab v4 — Lint and test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: BonusLab
+    steps:
+      - name: Code installation
+        uses: actions/checkout@v4
+
+      - name: Env setup
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          python-version: "3.14"
+
+      - name: Install libs
+        run: uv sync --frozen
+
+      - name: Lint with ruff
+        run: uv run ruff check .
+
+      - name: Format check
+        run: uv run ruff format --check .
+
+      - name: Test
+        run: uv run pytest -v
+
+      - name: Check coverage
+        run: |
+          uv run --with coverage coverage run -m pytest
+          uv run --with coverage coverage report --fail-under=91
