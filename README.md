@@ -20,7 +20,7 @@
 Generated with [Doxygen](https://www.doxygen.nl/) and [pdoc](https://pdoc.dev/) and published via GitHub Pages
 
 - Lab 1 — [Cantor set](https://damselettex.github.io/PPOIS/), [Turing machine](https://damselettex.github.io/PPOIS/pdoc/)
-- Lab 2 — [Transport company](https://github.com/damseletteX/PPOIS-OOP-projects/releases/tag/Lab2](https://github.com/damseletteX/PPOIS-OOP-projects/tree/main/Lab2/README.md)
+- Lab 2 — [Transport company](https://github.com/damseletteX/PPOIS-OOP-projects/tree/main/Lab2/README.md)
 - Lab 3 — [Library](https://github.com/damseletteX/PPOIS-OOP-projects/tree/main/Lab3/README.md)
 - Lab 4 — [Sort+Graph](https://github.com/damseletteX/PPOIS-OOP-projects/tree/main/Lab4/README.md)
 - Lab 5 (bonus) — [Suffix tree+DFS](https://github.com/damseletteX/PPOIS-OOP-projects/releases/tag/LabBonus)
