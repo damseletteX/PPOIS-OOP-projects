@@ -1,0 +1,42 @@
+name: Lab4 CI
+on:
+  push:
+    branches: [ "Lab*" ]
+  pull_request:
+    branches: [ "main", "Lab*" ]
+permissions: 
+  contents: read
+
+defaults:
+  run:
+    working-directory: Lab4
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: code installation
+        uses: actions/checkout@v4
+      
+      - name: env setup
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          python-version: "3.14"
+
+      - name: install libs
+        run: uv sync --frozen
+
+      - name: Lint with ruff
+        run: uv run ruff check .
+      
+      - name: Format check
+        run: uv run ruff format --check .
+
+      - name: Test
+        run: uv run pytest -v
+      - name: Check coverage
+        run: |
+          uv run --with coverage coverage run -m pytest
+          uv run --with coverage coverage report --fail-under=91
+    
